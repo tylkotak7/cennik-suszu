@@ -100,6 +100,7 @@ body{padding-bottom:70px}
 <header>
 <h1>Cennik suszu medycznego</h1>
 <p>Aktualizacja cennika apteki: 27.11.2026 · ceny bez Taxy Laborum (+5 zł za receptę)</p>
+<a id="apk" hidden href="https://github.com/tylkotak7/cennik-suszu/releases/latest/download/CennikSuszu.apk" style="display:inline-flex;margin-top:10px;min-height:40px;align-items:center;padding:0 14px;border-radius:99px;background:#ffe14a;color:#1d1a00;font-weight:700;text-decoration:none;font-size:14px">⬇ Pobierz apkę na Androida</a>
 <div class="best" id="best"></div>
 <nav><a href="#cennik" id="n-c">Cennik</a><a href="#odmiany" id="n-o">Odmiany</a></nav>
 </header>
@@ -292,6 +293,8 @@ $("sh").addEventListener("click",e=>{if(e.target.id==="sh"||e.target.id==="cl")r
  const o=e.target.closest("[data-open]");if(o){const x=D[+o.dataset.open];open(x.k,x.i);return}
  const r=e.target.closest(".of tr");if(r){const x=D[+r.dataset.i];open(x.k,x.i)}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+window.__back=()=>{if($("sh").classList.contains("on")){close();return true}if(location.hash==="#odmiany"){location.hash="";return true}return false};
+try{if(!/CennikSuszuApp/.test(navigator.userAgent)&&/Android/.test(navigator.userAgent))$("apk").hidden=false}catch(e){}
 route();renderC();renderO();
 try{if("serviceWorker" in navigator&&/github\.io$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
 }
