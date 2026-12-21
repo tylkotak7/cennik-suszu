@@ -72,7 +72,7 @@ th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}.n{t
 .star{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--mut);font-size:20px;cursor:pointer;line-height:1}
 .star[aria-pressed=true]{color:#ffd400;border-color:#8a7400}
 .t.b{background:#123f2b;color:#8ff0bf}
-.t.x{background:#4a1d1d;color:#ffb3a8}.c.out{opacity:.6}.c.h{box-shadow:none}
+.t.x{background:#4a1d1d;color:#ffb3a8}.c.out{opacity:.6}
 .rg{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mut)}.rg input{flex:1;accent-color:#3aa676;min-height:auto;padding:0;border:0;background:none}.rg b{color:var(--ink);white-space:nowrap}
 #cbar{position:fixed;left:0;right:0;bottom:0;z-index:7;display:none;gap:8px;justify-content:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(11,23,17,.96);border-top:1px solid var(--line)}
 #cbar.on{display:flex}#cbar button{min-height:46px;border-radius:12px;font:700 15px Inter;padding:0 18px;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink)}#cbar .p{background:#167a50;border-color:#167a50;color:#fff;flex:1;max-width:360px}
@@ -100,7 +100,7 @@ body{padding-bottom:70px}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <header>
 <h1>Cennik suszu medycznego</h1>
-<p>Aktualizacja cennika apteki: 03.12.2026 · ceny bez Taxy Laborum (+5 zł za receptę)</p>
+<p>Aktualizacja cennika apteki: 18.12.2026 · ceny bez Taxy Laborum (+5 zł za receptę)</p>
 <a id="apk" hidden href="https://github.com/tylkotak7/cennik-suszu/releases/latest/download/CennikSuszu.apk" style="display:inline-flex;margin-top:10px;min-height:40px;align-items:center;padding:0 14px;border-radius:99px;background:#ffe14a;color:#1d1a00;font-weight:700;text-decoration:none;font-size:14px">⬇ Pobierz apkę na Androida</a>
 <div class="best" id="best"></div>
 <nav><a href="#cennik" id="n-c">Cennik</a><a href="#odmiany" id="n-o">Odmiany</a></nav>
@@ -111,7 +111,7 @@ body{padding-bottom:70px}
 <div class="sr"><input id="q" type="search" placeholder="Szukaj odmiany lub firmy" aria-label="Szukaj"><button class="ft2" id="fb1" aria-expanded="false">Filtry</button></div>
 <div class="fx" id="fx1" hidden>
 <div class="row sc2" id="types">
-<button class="chip" data-t="" aria-pressed="true">Wszystkie</button><button class="chip" data-t="I" aria-pressed="false">Indica</button><button class="chip" data-t="S" aria-pressed="false">Sativa</button><button class="chip" data-t="H" aria-pressed="false">Hybryda</button><button class="chip y" id="hl" aria-pressed="false">Tylko dostępne</button><button class="chip" id="fv" aria-pressed="false">★ Ulubione</button>
+<button class="chip" data-t="" aria-pressed="true">Wszystkie</button><button class="chip" data-t="I" aria-pressed="false">Indica</button><button class="chip" data-t="S" aria-pressed="false">Sativa</button><button class="chip" data-t="H" aria-pressed="false">Hybryda</button><button class="chip y" id="hl" aria-pressed="false">Tylko dostępne</button><button class="chip y" id="hw" aria-pressed="false">Wyróżnione</button><button class="chip" id="fv" aria-pressed="false">★ Ulubione</button>
 </div>
 <div class="row"><select id="firm" aria-label="Firma"><option value="">Wszystkie firmy</option></select>
 <select id="sort" aria-label="Sortowanie"><option value="pg">Najtańsze za gram</option><option value="thc">Najwyższe THC</option><option value="cena">Najniższa cena opakowania</option><option value="val">Najwięcej THC za złotówkę</option><option value="name">Nazwa A–Z</option></select></div>
@@ -174,6 +174,14 @@ br:["Black Domina × White Russian (Delicious Seeds)","Hybryda z przewagą indik
 hk:["landrace z gór Hindukusz (Afganistan / Pakistan)","Czysta indica, jedna z najstarszych i najstabilniejszych odmian; baza dla wielu Kushy.",["ziemia","hasz","sosna"],0,""],
 dsm:["Do-Si-Dos × Mimosa (Sensi Seeds)","Hybryda z lekką przewagą indiki. Gładki, kremowy smak z owocami i cytrusową nutą Mimosy; delikatnie ciastkowy.",["cytrus","słodki","krem","owoce"],0,"https://seedfinder.eu/en/strain-info/dosimosa/sensi-seeds"],
 ss:["z rodziny Somango (Jack Herer × Super Skunk)","Skunkowa hybryda z owocowym mango; Somango wywodzi się z Soma Seeds.",["mango","skunk","owoce"],1,"https://www.leafly.ca/indica/somango"],
+bjg:["","Indica od Bliss Pharma; producent nie publikuje genetyki.",[],1,""],
+dp:["","Hybryda od Bliss Pharma; producent nie publikuje genetyki. Nazwa sugeruje sosnowy profil.",["sosna"],1,""],
+ww:["Brazylijska sativa × indica z południowych Indii (Green House Seeds, lata 90.)","Holenderski klasyk znany z kwiatów pokrytych białą warstwą żywicy, od której wzięła się nazwa.",["ziemia","drewno","przyprawy"],0,""],
+bnc:["Snake Cake × Dual OG #4 (Honey Sticks Genetics)","Hybryda o słodkim, bananowym smaku z soczystą nutą jagód i odrobiną czarnego pieprzu; kwiaty mocno oszronione żywicą.",["banan","jagody","pieprz","słodki"],0,"https://weedmaps.com/strains/bananaconda"],
+dog:["True OG × Banana OG (In House Genetics, jako Dual OG)","Odmiana „podwójnie OG” – w opisach zwykle cytryna, sosna i paliwo. Rodzic Banana Condy.",["cytryna","sosna","paliwo"],1,"https://www.jointcommerce.com/blog/dual-og-by-in-house-genetics-a-comprehensive-strain-guide"],
+km:["Animal Mints × Bubba Kush (Seed Junky Genetics)","Miętowo-ziemista odmiana z nutą sosny; gęste, ciemnozielone kwiaty z limonkowymi odcieniami. Wersja Tweed (Canopy Growth).",["mięta","ziemia","sosna","ciastko"],0,"https://ocs.ca/products/kush-mints-tweed-kush-mints"],
+pm:["","Sativa od S-Lab; producent nie publikuje genetyki. Nazwa sugeruje rodzinę MAC.",["cytrus","krem"],1,""],
+mgo:["KC 33 × Afghani (wg Leafly)","Indica Tilray o tropikalnym, mangowym aromacie z nutą cytrusów. Terpeny: kariofilen, myrcen, limonen.",["mango","cytrus","słodki"],0,"https://www.leafly.com/strains/mango"],
 gp:["Apples & Bananas × Grape Gas (Compound Genetics)","Nowoczesna hybryda z przewagą indiki. Aromat chrupiącego jabłka, zielonego banana i winogron z wyraźnym „gazem”. Terpeny: kariofilen, limonen, linalol.",["jabłko","banan","winogrono","paliwo"],0,"https://www.leafly.com/brands/floracal-farms/products/floracal-farms-gastro-pop-hybrid-smalls-1g-flower"],
 gg:["Chem's Sister × Sour Dubb × Chocolate Diesel","Gorilla Glue #4 – słynie z tak dużej ilości żywicy, że „klei” nożyczki.",["paliwo","ziemia","sosna","czekolada"],0,""],
 flm:["","Frozen Lemon Mints od Four 20 Pharma; producent nie publikuje genetyki. Nazwa wskazuje na profil cytryny i mięty.",["cytryna","mięta"],1,"https://www.doktorabc.com/de/behandlungen/420-evolution-27-1-flm-ca-frozen-lemon-mints"],
@@ -191,21 +199,65 @@ bh:["","Sativa w stylu Haze; producent nie publikuje genetyki.",["cytrus","przyp
 pdr:["","Indica; producent nie publikuje genetyki.",[],1,""],
 fp:["Green Ribbon × Granddaddy Purple × Tahoe Alien","Fruity Pebbles OG – bardzo słodka, owocowa hybryda.",["owoce","słodki","jagody"],0,""]};
 const R=[
-["Aurora",20,"Pink Kush","Indica 90%",10,499,0,"pk"],["Aurora",22,"Ghost Train Haze","Sativa 80%",10,399,0,"gth"],["Aurora",27,"Farm Gas","Indica 70%",10,289,0,"fg"],["Aurora",27,"Black Jelly","Sativa 70%",10,339,0,"bj"],["Aurora",27,"Electric Honey Dew","Sativa 70%",10,299,0,"ehd"],["Aurora",29,"Sourdough","Indica 75%",10,349,0,"sd"],["Aurora",29,"Chemango Kush","Indica",10,389,1,"chk"],["Aurora",29,"Black Jelly","Sativa 70%",10,419,0,"bj"],["Aurora",29,"Pink Diesel","Indica 90%",10,379,0,"pd"],["Aurora",29,"Cosmic Cream","Indica 70%",10,399,0,"cc"],
-["Bliss Pharma",22,"OG Kush","Indica 70%",10,349,0,"ogk"],["Bliss Pharma",25,"Strawberry OG","Hybryda 50/50",10,359,0,"sog"],
-["Canopy Growth",19,"Red No. 2 Jack Haze","Sativa 80%",5,199,0,"jh"],["Canopy Growth",25,"Florida Kush","Indica 90%",15,519,0,"fk"],["Canopy Growth",27,"Chemsicle","Sativa 60%",15,519,0,"chs"],["Canopy Growth",30,"Ultra Jack","Sativa 90%",15,499,1,"uj"],
-["Cantourage",25,"MAC1","Hybryda 50/50",10,289,0,"mac"],["Cantourage",25.3,"Slurricane Mint","Hybryda 50/50",10,399,0,"slm"],["Cantourage",26,"Gelato33","Hybryda 50/50",10,309,0,"g33"],["Cantourage",26.3,"Modified Gas","Hybryda 50/50",10,289,0,"mg"],["Cantourage",27.3,"Pave","Hybryda 50/50",10,329,0,"pv"],["Cantourage",27.9,"Orange Cake","Hybryda 50/50",10,399,0,"oc"],
-["Cosma",20,"Orange Cream Pop","Sativa 70%",10,339,0,"ocp"],["Cosma",22,"Black Russian","Hybryda 50/50",10,269,0,"br"],["Cosma",22,"Hindu Kush","Indica 100%",10,269,0,"hk"],["Cosma",22,"Dosimosa","Hybryda 50/50",10,339,0,"dsm"],["Cosma",22,"Somango Skunk","Hybryda 50/50",10,339,0,"ss"],
-["Four20 Pharma",22,"MAC-1","Hybryda 50/50",15,449,0,"mac"],["Four20 Pharma",25,"Gastro Pop","Indica 60%",15,499,0,"gp"],["Four20 Pharma",25,"MAC-1","Hybryda 50/50",15,499,0,"mac"],["Four20 Pharma",25,"Gorilla Glue","Indica 60%",15,489,0,"gg"],["Four20 Pharma",25,"Frozen Lemon Mints","Sativa 70%",15,519,0,"flm"],["Four20 Pharma",27,"GMO","Indica 90%",15,439,0,"gmo"],["Four20 Pharma",27,"Masterpiece","Indica 60%",15,519,0,"msp"],
-["Curaleaf",26,"LA Kush","Indica 70%",10,299,0,"lak"],
-["Medalchemy",24,"Wedding Pop Triangle","Sativa 60%",10,230,1,"wpt"],["Medalchemy",25,"Zookies","Indica 60%",10,230,1,"zk"],
-["Suprobion",23,"Gorilla Glue","Indica 60%",10,249,1,"gg"],["Suprobion",23,"Mystic Wonder","Indica 60%",10,249,1,"mw"],
-["S-Lab",18,"Blueberry","Indica 80%",15,199,1,"bb"],["S-Lab",18,"Blue Cheese","Indica 60%",15,419,0,"bc"],["S-Lab",22,"Master Kush","Indica 90%",15,399,0,"mk"],["S-Lab",22,"Pink Kush","Indica 90%",15,339,0,"pk"],["S-Lab",22,"Lilac Diesel","Sativa 60%",15,419,0,"ld"],["S-Lab",22,"Baltic Haze","Sativa 70%",15,439,1,"bh"],["S-Lab",22,"Phantom Drift","Indica 60%",15,449,0,"pdr"],["S-Lab",22,"Fruity Pebbles","Hybryda 50/50",15,439,0,"fp"],
-["Synoptis",22,"Lilac Diesel","Sativa 60%",15,349,0,"ld"],
-["Tilray",18,"Blue Cheese","Indica",15,299,0,"bc"],["Tilray",18,"Master Kush","Indica",15,329,0,"mk"],["Tilray",22,"Blueberry","Indica",15,329,0,"bb"],["Tilray",22,"Pink Kush","Indica 90%",15,339,0,"pk"],["Tilray",22,"Lilac Diesel","Sativa 60%",15,349,0,"ld"]];
+["Aurora", 20, "Pink Kush", "Indica 90%", 10, 499, 0, "pk", 0],
+["Aurora", 22, "Ghost Train Haze", "Sativa 80%", 10, 399, 0, "gth", 0],
+["Aurora", 27, "Farm Gas", "Indica 70%", 10, 289, 0, "fg", 0],
+["Aurora", 27, "Black Jelly", "Sativa 70%", 10, 339, 0, "bj", 0],
+["Aurora", 27, "Electric Honey Dew", "Sativa 70%", 10, 299, 0, "ehd", 0],
+["Aurora", 29, "Sourdough", "Indica 75%", 10, 349, 0, "sd", 0],
+["Aurora", 29, "Black Jelly", "Sativa 70%", 10, 419, 0, "bj", 0],
+["Aurora", 29, "Pink Diesel", "Indica", 10, 379, 0, "pd", 0],
+["Aurora", 29, "Cosmic Cream", "Hybryda z d. Sativa", 10, 399, 0, "cc", 0],
+["Bliss Pharma", 22, "OG Kush", "Hybryda", 10, 336, 0, "ogk", 0],
+["Bliss Pharma", 22, "Hindu Kush", "Indica 100%", 10, 269, 0, "hk", 0],
+["Bliss Pharma", 22, "Bronze Jaguar", "Indica", 10, 286, 0, "bjg", 0],
+["Bliss Pharma", 22, "Orange Cream Pop", "Hybryda/Sativa", 10, 306, 0, "ocp", 0],
+["Bliss Pharma", 25, "Dragonpine", "Hybryda", 10, 306, 0, "dp", 0],
+["Bliss Pharma", 25, "Strawberry OG", "Hybryda", 10, 359, 0, "sog", 0],
+["Canopy Growth", 19, "Red No. 2 Jack Haze", "Sativa", 5, 199, 0, "jh", 1],
+["Canopy Growth", 25, "Florida Kush", "Indica", 15, 519, 0, "fk", 0],
+["Canopy Growth", 27, "White Widow", "Indica", 15, 519, 0, "ww", 0],
+["Canopy Growth", 27, "Chemsicle", "Sativa", 15, 519, 0, "chs", 0],
+["Canopy Growth", 27, "Banana Conda", "Hybryda", 15, 529, 0, "bnc", 0],
+["Canopy Growth", 27, "Duel OG", "Indica", 15, 529, 0, "dog", 0],
+["Canopy Growth", 29, "Ultra Jack", "Sativa", 15, 499, 0, "uj", 0],
+["Canopy Growth", 30, "Kush Mints", "Indica", 15, 499, 0, "km", 0],
+["Cantourage", 25, "MAC1", "Hybryda 50/50", 10, 289, 0, "mac", 0],
+["Cantourage", 25.3, "Slurricane Mint", "Hybryda 50/50", 10, 399, 0, "slm", 0],
+["Cantourage", 26, "Gelato33", "Hybryda 50/50", 10, 309, 0, "g33", 0],
+["Cantourage", 26.3, "Modified Gas", "Hybryda 50/50", 10, 289, 0, "mg", 1],
+["Cantourage", 27.3, "Pave", "Hybryda 50/50", 10, 329, 0, "pv", 0],
+["Cantourage", 27.9, "Orange Cake", "Hybryda 50/50", 10, 399, 0, "oc", 0],
+["Cosma", 20, "Orange Cream Pop", "Sativa 70%", 10, 339, 0, "ocp", 0],
+["Cosma", 22, "Black Russian", "Hybryda 50/50", 10, 269, 0, "br", 1],
+["Cosma", 22, "Hindu Kush", "Indica 100%", 10, 269, 0, "hk", 1],
+["Cosma", 22, "Dosimosa", "Hybryda 50/50", 10, 339, 0, "dsm", 0],
+["Cosma", 22, "Somango Skunk", "Hybryda 50/50", 10, 339, 0, "ss", 0],
+["Four20 Pharma", 22, "MAC-1", "Hybryda 50/50", 15, 449, 0, "mac", 0],
+["Four20 Pharma", 22, "Gorilla Glue", "Indica 60%", 15, 469, 0, "gg", 0],
+["Four20 Pharma", 25, "MAC-1", "Hybryda 50/50", 15, 499, 0, "mac", 0],
+["Four20 Pharma", 25, "Gorilla Glue", "Indica 60%", 15, 489, 0, "gg", 0],
+["Four20 Pharma", 25, "Frozen Lemon Mints", "Hybryda z d. Sativa", 15, 519, 0, "flm", 0],
+["Four20 Pharma", 27, "GMO", "Hybryda z d. Indica", 15, 439, 0, "gmo", 0],
+["Four20 Pharma", 27, "Masterpiece", "Hybryda z d. Indica", 15, 519, 0, "msp", 0],
+["Curaleaf", 26, "LA Kush", "Hybryda/Indica", 10, 299, 0, "lak", 0],
+["Medalchemy", 24, "Wedding Pop Triangle", "Hybryda/Sativa", 10, 230, 0, "wpt", 0],
+["Medalchemy", 25, "Zookies", "Hybryda/Indica", 10, 230, 0, "zk", 0],
+["S-Lab", 18, "Blue Cheese", "Indica", 15, 419, 0, "bc", 0],
+["S-Lab", 22, "Master Kush", "Indica 90%", 15, 399, 0, "mk", 0],
+["S-Lab", 22, "Lilac Diesel", "Sativa 60%", 15, 419, 0, "ld", 0],
+["S-Lab", 22, "Baltic Haze", "Sativa 70%", 15, 439, 0, "bh", 0],
+["S-Lab", 22, "Phantom Drift", "Indica", 15, 449, 0, "pdr", 0],
+["S-Lab", 22, "Fruity Pebbles", "Hybryda 50/50", 15, 439, 0, "fp", 0],
+["S-Lab", 22, "Platinum MAC", "Sativa", 15, 459, 0, "pm", 0],
+["Tilray", 18, "Blue Cheese", "Indica", 15, 299, 0, "bc", 1],
+["Tilray", 18, "Master Kush", "Indica", 15, 329, 0, "mk", 1],
+["Tilray", 22, "Pink Kush", "Indica 90%", 15, 339, 0, "pk", 1],
+["Tilray", 22, "Mango", "Indica", 15, 339, 0, "mgo", 1],
+["Tilray", 22, "Lilac Diesel", "Sativa 60%", 15, 349, 0, "ld", 1]];
 
 const ind=d=>{let m=d.match(/(Indica|Sativa) (\d+)%/);if(m)return m[1]=="Indica"?+m[2]:100-m[2];if(/z d\. Sativa|\/Sativa/.test(d))return 40;if(/z d\. Indica|\/Indica/.test(d))return 60;if(/^Indica/.test(d))return 100;if(/^Sativa/.test(d))return 0;return 50};
-const D=R.map(([f,thc,n,d,g,c,h,k],i)=>({i,id:f+"|"+n+"|"+thc,f,thc,n,d,g,c,b:!!h,k,pg:c/g,ix:ind(d),t:/^Hybryda/.test(d)?"H":/^Indica/.test(d)?"I":"S"}));
+const D=R.map(([f,thc,n,d,g,c,h,k,w],i)=>({i,id:f+"|"+n+"|"+thc,f,thc,n,d,g,c,b:!!h,hl:!!w,k,pg:c/g,ix:ind(d),t:/^Hybryda/.test(d)?"H":/^Indica/.test(d)?"I":"S"}));
 const EX=[["Ex. Normatum","1% / 5%","30 ml",398,350],["Ex. Normatum","2,5% / 2,5%","30 ml",489,430],["Ex. Normatum Pharmacann","2,5% / 2,5%","30 g",569.04,499],["Ex. Normatum Pharmacann","5%","10 g",476.46,419],["Ex. Normatum Pharmacann","10%","10 g",760.79,669]];
 const TN={I:"Indica",S:"Sativa",H:"Hybryda"},TC={I:"var(--I)",S:"var(--S)",H:"var(--H)"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -228,14 +280,14 @@ const AR=Object.entries(G.reduce((a,g)=>{g.K[2].forEach(x=>a[x]=(a[x]||0)+1);ret
 const S={pg:(a,b)=>a.pg-b.pg,thc:(a,b)=>b.thc-a.thc||a.pg-b.pg,cena:(a,b)=>a.c-b.c,val:(a,b)=>a.pg/a.thc-b.pg/b.thc,name:(a,b)=>a.n.localeCompare(b.n,"pl")};
 $("thc").value=st.thc;$("thc2").value=st.thc2;
 function card(x){const fav=st.fav.includes(x.id),cm=st.cmp.includes(x.id);
- return `<article class="c${x.b?" out":""}" data-i="${x.i}"><div class="top"><div><div class="f">${esc(x.f)}</div><h2>${esc(x.n)}</h2></div><div class="pg"><b>${zl(x.pg)}</b><small>za gram</small></div></div><div class="tags"><span class="t">THC ${pct(x.thc)}</span><span class="t ${x.t==="I"?"i":x.t==="S"?"s":""}">${esc(x.d)}</span>${BEST.has(x.i)?'<span class="t b">najtańsza wersja</span>':""}${x.b?'<span class="t x">brak w aptece</span>':""}</div><div class="meta"><span>${x.g} g · <b>${zl(x.c)}</b></span></div><div class="cb2"><span class="more">Opis →</span><span style="display:flex;gap:6px"><button class="ib" data-act="cmp" aria-pressed="${cm}">${cm?"✓ W porównaniu":"Porównaj"}</button><button class="star" data-act="fav" aria-pressed="${fav}" aria-label="Ulubione">${fav?"★":"☆"}</button></span></div></article>`}
+ return `<article class="c${x.b?" out":""}${x.hl?" h":""}" data-i="${x.i}"><div class="top"><div><div class="f">${esc(x.f)}</div><h2>${esc(x.n)}</h2></div><div class="pg"><b>${zl(x.pg)}</b><small>za gram</small></div></div><div class="tags"><span class="t">THC ${pct(x.thc)}</span><span class="t ${x.t==="I"?"i":x.t==="S"?"s":""}">${esc(x.d)}</span>${BEST.has(x.i)?'<span class="t b">najtańsza wersja</span>':""}${x.b?'<span class="t x">brak w aptece</span>':""}${x.hl?'<span class="t y">wyróżnione</span>':""}</div><div class="meta"><span>${x.g} g · <b>${zl(x.c)}</b></span></div><div class="cb2"><span class="more">Opis →</span><span style="display:flex;gap:6px"><button class="ib" data-act="cmp" aria-pressed="${cm}">${cm?"✓ W porównaniu":"Porównaj"}</button><button class="star" data-act="fav" aria-pressed="${fav}" aria-label="Ulubione">${fav?"★":"☆"}</button></span></div></article>`}
 function renderC(){
  const q=$("q").value.trim().toLowerCase(),f=$("firm").value;st.thc=+$("thc").value;$("thcv").textContent=st.thc+"%";
- const L=D.filter(x=>(!st.t||x.t===st.t)&&(!st.hl||!x.b)&&(!st.fv||st.fav.includes(x.id))&&x.thc>=st.thc&&(!f||x.f===f)&&(!q||(x.n+" "+x.f+" "+x.d).toLowerCase().includes(q))).sort(S[$("sort").value]);
+ const L=D.filter(x=>(!st.t||x.t===st.t)&&(!st.hl||!x.b)&&(!st.hw||x.hl)&&(!st.fv||st.fav.includes(x.id))&&x.thc>=st.thc&&(!f||x.f===f)&&(!q||(x.n+" "+x.f+" "+x.d).toLowerCase().includes(q))).sort(S[$("sort").value]);
  $("cnt").textContent=L.length+" z "+D.length+" pozycji"+(st.fav.length?` · ulubione: ${st.fav.length}`:"");
  $("list").innerHTML=L.length?L.map(card).join(""):`<div class="empty">${st.fv&&!st.fav.length?"Nie masz jeszcze ulubionych — dotknij ☆ przy odmianie.":"Brak odmian dla tych filtrów."}</div>`;
  document.querySelectorAll("#types [data-t]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===st.t));
- $("hl").setAttribute("aria-pressed",st.hl);$("fv").setAttribute("aria-pressed",st.fv);bar();fcount();save();
+ $("hl").setAttribute("aria-pressed",st.hl);$("hw").setAttribute("aria-pressed",!!st.hw);$("fv").setAttribute("aria-pressed",st.fv);bar();fcount();save();
 }
 const leaf=`<svg viewBox="0 0 100 100" fill="#fff"><path d="M50 95V55M50 55C46 35 47 18 50 4c3 14 4 31 0 51zM50 58C36 44 26 30 22 16c13 8 24 22 28 42zM50 58c14-14 24-28 28-42-13 8-24 22-28 42zM50 62C34 58 18 50 8 40c15 1 30 9 42 22zM50 62c16-4 32-12 42-22-15 1-30 9-42 22z" stroke="#fff" stroke-width="2"/></svg>`;
 function renderO(){
@@ -258,7 +310,7 @@ function open(k,sel){
  ${K0[2].length?`<div class="lbl">Profil zapachowy</div><div class="ar">${K0[2].map(a=>`<span>${esc(a)}</span>`).join("")}</div>`:""}
  <div class="lbl">Indica / Sativa (${esc(x.f)})</div><div class="ratio"><span style="width:${x.ix}%;background:var(--I)"></span><span style="width:${100-x.ix}%;background:var(--S)"></span></div><div class="rl"><span>Indica ${x.ix}%</span><span>Sativa ${100-x.ix}%</span></div>
  <div class="lbl">W cenniku — ${g.it.length===1?"1 pozycja":g.it.length+" pozycje"} (dotknij, by wybrać)</div>
- <table class="of">${g.it.slice().sort((a,b)=>a.pg-b.pg).map(y=>`<tr data-i="${y.i}" class="${y.i===x.i?"me":""}"><td>${esc(y.f)}${y.b?" · brak":""}${st.fav.includes(y.id)?" ★":""}</td><td class="n">${pct(y.thc)}</td><td class="n">${y.g} g · ${zl(y.c)}</td><td class="n"><b>${zl(y.pg)}/g</b></td></tr>`).join("")}</table>
+ <table class="of">${g.it.slice().sort((a,b)=>a.pg-b.pg).map(y=>`<tr data-i="${y.i}" class="${y.i===x.i?"me":""}"><td>${esc(y.f)}${y.b?" · brak":""}${y.hl?" ●":""}${st.fav.includes(y.id)?" ★":""}</td><td class="n">${pct(y.thc)}</td><td class="n">${y.g} g · ${zl(y.c)}</td><td class="n"><b>${zl(y.pg)}/g</b></td></tr>`).join("")}</table>
  <p class="unc">Wybrana: ${esc(x.f)} ${x.g} g — ${zl(x.c)}.</p>
  <div class="cb2" style="margin-top:10px"><button class="ib" data-sact="fav" data-id="${esc(x.id)}" aria-pressed="${fav}">${fav?"★ W ulubionych":"☆ Dodaj do ulubionych"}</button><button class="ib" data-sact="cmp" data-id="${esc(x.id)}" aria-pressed="${st.cmp.includes(x.id)}">${st.cmp.includes(x.id)?"✓ W porównaniu":"Porównaj"}</button></div>
  <a class="go" href="${gd}" target="_blank" rel="noopener">Sprawdź dostępność w aptekach ↗</a>
@@ -275,13 +327,13 @@ function compare(){
  ${row("Zapach",x=>esc((K[x.k]||[,,[]])[2].join(", ")||"—"))}${row("Genetyka",x=>esc((K[x.k]||[""])[0]||"brak danych"))}
  </table><div class="cb2" style="margin-top:14px">${L.map(x=>`<button class="ib" data-open="${x.i}">${esc(clean(x.n))} →</button>`).join("")}</div></div>`);
 }
-function fcount(){const n1=[st.t,st.hl,st.fv,st.thc>18,$("firm").value].filter(Boolean).length,n2=[st.t2,st.a,st.thc2>18].filter(Boolean).length;
+function fcount(){const n1=[st.t,st.hl,st.hw,st.fv,st.thc>18,$("firm").value].filter(Boolean).length,n2=[st.t2,st.a,st.thc2>18].filter(Boolean).length;
  [["fb1",n1],["fb2",n2]].forEach(([id,n])=>{const b=$(id);b.textContent=n?`Filtry (${n})`:"Filtry";b.classList.toggle("on",n>0)})}
 [["fb1","fx1"],["fb2","fx2"]].forEach(([b,p])=>$(b).addEventListener("click",()=>{const o=$(p).hidden;$(p).hidden=!o;$(b).setAttribute("aria-expanded",o)}));
 const close=()=>{$("sh").classList.remove("on");$("sh").setAttribute("aria-hidden","true")};
 function route(){const o=location.hash==="#odmiany";$("v-c").hidden=o;$("v-o").hidden=!o;$("n-c").classList.toggle("on",!o);$("n-o").classList.toggle("on",o)}
 window.addEventListener("hashchange",route);
-$("types").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="hl")st.hl=!st.hl;else if(b.id==="fv")st.fv=!st.fv;else st.t=b.dataset.t;renderC()});
+$("types").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="hl")st.hl=!st.hl;else if(b.id==="hw")st.hw=!st.hw;else if(b.id==="fv")st.fv=!st.fv;else st.t=b.dataset.t;renderC()});
 $("types2").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.t2=b.dataset.t;renderO()}});
 $("ars").addEventListener("click",e=>{const b=e.target.closest("button");if(b){st.a=st.a===b.dataset.a?"":b.dataset.a;renderO()}});
 ["q","firm","sort","thc"].forEach(id=>$(id).addEventListener("input",renderC));["q2","thc2"].forEach(id=>$(id).addEventListener("input",renderO));
@@ -297,6 +349,7 @@ $("sh").addEventListener("click",e=>{if(e.target.id==="sh"||e.target.id==="cl")r
 document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 window.__back=()=>{if($("sh").classList.contains("on")){close();return true}if(location.hash==="#odmiany"){location.hash="";return true}return false};
 try{if(!/CennikSuszuApp/.test(navigator.userAgent)&&/Android/.test(navigator.userAgent))$("apk").hidden=false}catch(e){}
+if(!D.some(x=>x.b)){$("hl").hidden=true;st.hl=false}
 route();renderC();renderO();
 try{if("serviceWorker" in navigator&&/github\.io$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}
 }
